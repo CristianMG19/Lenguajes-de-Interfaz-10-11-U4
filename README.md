@@ -27,6 +27,6 @@ Archivo: Practica03/main.asm. La consulta muestra las unidades lógicas disponib
 
 1. Extraer el ZIP completo.
 2. Tener Visual Studio 2022 con las herramientas de C++ para escritorio, MASM y un SDK de Windows. Irvine32 debe estar instalado en C:\Irvine; si está en otra ubicación, ajustar IrvineDir en el proyecto.
-3. Abrir Practicas_U4.sln para ver las tres prácticas, o la solución individual dentro de cada carpeta.
+3. Abrir la solución individual dentro de cada carpeta.
 4. Seleccionar Debug y x86. En la solución general, establecer como proyecto de inicio la práctica que se quiera ejecutar.
 5. Compilar y ejecutar. Para observar la salida de la práctica 02 antes de que cierre la ventana, usar Ctrl+F5.
