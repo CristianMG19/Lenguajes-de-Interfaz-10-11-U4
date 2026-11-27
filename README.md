@@ -30,15 +30,3 @@ Archivo: Practica03/main.asm. La consulta muestra las unidades lógicas disponib
 3. Abrir Practicas_U4.sln para ver las tres prácticas, o la solución individual dentro de cada carpeta.
 4. Seleccionar Debug y x86. En la solución general, establecer como proyecto de inicio la práctica que se quiera ejecutar.
 5. Compilar y ejecutar. Para observar la salida de la práctica 02 antes de que cierre la ventana, usar Ctrl+F5.
-
-## Qué se comprobó
-
-Se verificó que las instrucciones de los cuatro archivos fuente coinciden con las originales: solo se cambiaron comentarios, encabezados y espacios. Las tres prácticas se compilaron y enlazaron con las herramientas x86 de Visual Studio 2022. La práctica híbrida se ejecutó y mostró Resultado: 33.
-
-La revisión visual de los colores y del cursor, la conexión física de una memoria y la ejecución desde el depurador gráfico quedan pendientes de comprobación manual. No se presentan como pruebas ya realizadas.
-
-## Archivos para entregar
-
-Las tres carpetas contienen los archivos .asm solicitados. Practica02 incluye también main.c. Se agregaron las soluciones .sln, los proyectos .vcxproj y sus filtros para facilitar la apertura en Visual Studio.
-
-Para GitHub, subir las carpetas con sus archivos fuente, de manera que se puedan consultar directamente. No es necesario subir carpetas Debug, obj o .vs. El ZIP no incluye archivos temporales de compilación ni bibliotecas de terceros.
